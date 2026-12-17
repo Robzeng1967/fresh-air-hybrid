@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TELCA fresh-air cabinet air conditioners</title>
+<meta name="description" content="TELCA fresh-air cabinet air conditioners for outdoor telecom cabinets. Enter your city to see how much energy one unit saves a year.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#" aria-label="TELCA"><img src="assets/logo_white.png" alt="TELCA" width="200" height="44"></a>
+    <nav>
+      <a href="#products" data-t="nav_products">Products</a>
+      <a href="#check" data-t="nav_check">Savings by city</a>
+      <a href="#contact" data-t="nav_contact">Contact</a>
+      <button id="lang" type="button" aria-label="Language">中文</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <h1 data-t="hero_h">Cooling outdoor cabinets with the outdoor air</h1>
+      <p class="lead" data-t="hero_p">When it is cool enough outside, TELCA fresh-air cabinet air conditioners cool the cabinet with outdoor air and leave the compressor off. How much of the year that is depends on the climate: look up your city below.</p>
+      <form class="search hero-search" data-form="1" autocomplete="off">
+        <label for="q1" class="sr" data-t="search_label">Your city</label>
+        <input id="q1" name="q" list="citylist" data-tp="search_ph" placeholder="Enter your city, e.g. Sydney">
+        <button type="submit" data-t="search_btn">See my savings</button>
+      </form>
+      <p class="hint" id="count-hint"></p>
+    </div>
+    <div class="hero-img">
+      <picture><source srcset="assets/TAF-3036D.webp" type="image/webp"><img src="assets/TAF-3036D.png" alt="TAF-3036D" width="338" height="600"></picture>
+      <span class="cap">TAF-3036D · 3 kW</span>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <h2 data-t="why_h">Why fresh air</h2>
+    <div class="cards3">
+      <div class="card"><h3 data-t="why1_h">Less electricity</h3><p data-t="why1_p">Free cooling replaces compressor hours. The saving depends on the local climate: enter your city below to see it.</p></div>
+      <div class="card"><h3 data-t="why2_h">Fits the cabinet door</h3><p data-t="why2_p">Door-mounted units sized like conventional cabinet air conditioners, from 1 kW to 4 kW, for new and existing sites.</p></div>
+      <div class="card"><h3 data-t="why3_h">Compressor when needed</h3><p data-t="why3_p">On hot days the compressor cools the cabinet as usual.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="products">
+  <div class="wrap">
+    <h2 data-t="prod_h">Models developed so far, with more to come</h2>
+    <div class="cards4" id="prod-cards"></div>
+    <p class="note" data-t="prod_note">W/K: heat removed by fresh air for each kelvin the outdoor air is cooler than the cabinet. Sizes are H × W × D. Product images are illustrative.</p>
+  </div>
+</section>
+
+<section id="check" class="check">
+  <div class="wrap">
+    <h2 data-t="check_h">How much does one unit save in your city?</h2>
+    <p data-t="check_p">Pick a city from the list. The result is a one-page energy-saving briefing for that city, which you can print or save as PDF.</p>
+    <form class="search" data-form="2" autocomplete="off">
+      <label for="q2" class="sr" data-t="search_label">Your city</label>
+      <input id="q2" name="q" list="citylist" data-tp="search_ph" placeholder="Enter your city, e.g. Sydney">
+      <button type="submit" data-t="search_btn">See my savings</button>
+    </form>
+    <p class="msg" id="msg" role="status"></p>
+    <details class="all-cities"><summary data-t="all_cities">All cities in the list</summary><div id="city-index"></div></details>
+  </div>
+</section>
+
+<section id="report" class="report" hidden></section>
+</main>
+
+<footer id="contact" class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <img src="assets/logo_white.png" alt="TELCA" width="200" height="44">
+      <p data-t="foot_p">TELCA fresh-air cabinet air conditioners</p>
+    </div>
+    <div class="contact">
+      <h2 data-t="contact_h">Contact us</h2>
+      <p><span data-t="email">Email</span>: <a href="mailto:info@telca-cooling.com">info@telca-cooling.com</a></p>
+      <p><span data-t="phone">Phone</span>: <a href="tel:+8613602568128">+86 136 0256 8128</a></p>
+      <p><a href="https://www.telca-cooling.com">www.telca-cooling.com</a></p>
+    </div>
+  </div>
+</footer>
+<datalist id="citylist"></datalist>
+<script src="app.js"></script>
+</body>
+</html>
