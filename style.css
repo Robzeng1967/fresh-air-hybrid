@@ -101,7 +101,7 @@ table.t thead th { background: var(--dk2); color: #fff; font-weight: 600; }
   .hero { min-height: 0; padding: 48px 0 0; background: var(--dk1); display: block; }
   .hero::before { display: none; }
   .hero-txt { max-width: none; padding-bottom: 32px; }
-  .hero-img-m { display: block; }
+  .hero-img-m { display: block; margin: 0 -20px; }
   .hero-img-m img { display: block; width: 100%; height: auto; }
   .hero h1 { font-size: 1.9rem; }
   .cards3, .cards4 { grid-template-columns: 1fr 1fr; }
