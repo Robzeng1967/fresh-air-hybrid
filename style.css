@@ -26,9 +26,8 @@ h2 { font-size: 1.75rem; }
 .hero-in { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center; }
 .hero h1 { font-size: 2.5rem; }
 .lead { font-size: 1.15rem; color: #dbe6ef; max-width: 36em; }
-.hero-img { background: var(--lt2); border-radius: 12px; padding: 22px; text-align: center; }
-.hero-img img { max-height: 420px; width: auto; }
-.hero-img .cap { display: block; color: var(--muted); font-size: .85rem; margin-top: 6px; }
+.hero-img { background: var(--lt2); border-radius: 12px; overflow: hidden; }
+.hero-img img { display: block; width: 100%; height: auto; }
 .hint { color: #b8c7d4; font-size: .9rem; }
 
 .search { display: flex; gap: 8px; margin: 22px 0 8px; max-width: 560px; }
