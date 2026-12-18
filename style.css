@@ -15,6 +15,7 @@ h2 { font-size: 1.75rem; }
 
 .top { background: var(--dk1); position: sticky; top: 0; z-index: 10; }
 .top-in { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+.top .wrap, .hero .wrap { max-width: none; padding-left: 48px; padding-right: 48px; }
 .brand img { display: block; width: 200px; }
 #check, #report, #products, #contact { scroll-margin-top: 72px; }
 .top nav { display: flex; gap: 18px; align-items: center; }
@@ -22,7 +23,7 @@ h2 { font-size: 1.75rem; }
 .top nav a:hover { color: var(--gold); }
 #lang { background: transparent; color: #fff; border: 1px solid #fff6; border-radius: 4px; padding: 4px 10px; cursor: pointer; font: inherit; }
 
-.hero { position: relative; background: var(--dk1) url("assets/banner-cover.jpg") 50% 53%/cover no-repeat; color: #fff; padding: 96px 0 104px; min-height: 620px; display: flex; align-items: center; }
+.hero { position: relative; background: var(--dk1) url("assets/banner-cover.jpg") 50% 51%/cover no-repeat; color: #fff; padding: 96px 0 104px; min-height: 40vw; display: flex; align-items: center; }
 .hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(10,31,51,.95) 0%, rgba(10,31,51,.86) 30%, rgba(10,31,51,.55) 50%, rgba(10,31,51,.12) 68%, rgba(10,31,51,0) 82%); }
 .hero-in { position: relative; width: 100%; display: block; }
 .hero-txt { max-width: 600px; }
@@ -95,6 +96,7 @@ table.t thead th { background: var(--dk2); color: #fff; font-weight: 600; }
 .foot p { margin: 4px 0; }
 
 @media (max-width: 860px) {
+  .top .wrap, .hero .wrap { padding-left: 20px; padding-right: 20px; }
   .hero { min-height: 520px; padding: 64px 0 72px; background-position: 72% 45%; }
   .hero::before { background: linear-gradient(180deg, rgba(10,31,51,.93) 0%, rgba(10,31,51,.82) 55%, rgba(10,31,51,.62) 100%); }
   .hero-txt { max-width: none; }
