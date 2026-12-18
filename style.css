@@ -27,6 +27,7 @@ h2 { font-size: 1.75rem; }
 .hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(10,31,51,.95) 0%, rgba(10,31,51,.86) 30%, rgba(10,31,51,.55) 50%, rgba(10,31,51,.12) 68%, rgba(10,31,51,0) 82%); }
 .hero-in { position: relative; width: 100%; display: block; }
 .hero-txt { max-width: 600px; }
+.hero-img-m { display: none; }
 .hero h1 { font-size: 2.5rem; }
 .lead { font-size: 1.15rem; color: #dbe6ef; max-width: 36em; }
 .hint { color: #b8c7d4; font-size: .9rem; }
@@ -97,9 +98,11 @@ table.t thead th { background: var(--dk2); color: #fff; font-weight: 600; }
 
 @media (max-width: 860px) {
   .top .wrap, .hero .wrap { padding-left: 20px; padding-right: 20px; }
-  .hero { min-height: 520px; padding: 64px 0 72px; background-position: 72% 45%; }
-  .hero::before { background: linear-gradient(180deg, rgba(10,31,51,.93) 0%, rgba(10,31,51,.82) 55%, rgba(10,31,51,.62) 100%); }
-  .hero-txt { max-width: none; }
+  .hero { min-height: 0; padding: 48px 0 0; background: var(--dk1); display: block; }
+  .hero::before { display: none; }
+  .hero-txt { max-width: none; padding-bottom: 32px; }
+  .hero-img-m { display: block; }
+  .hero-img-m img { display: block; width: 100%; height: auto; }
   .hero h1 { font-size: 1.9rem; }
   .cards3, .cards4 { grid-template-columns: 1fr 1fr; }
   .big { grid-template-columns: 1fr 1fr; }
