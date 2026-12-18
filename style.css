@@ -22,12 +22,12 @@ h2 { font-size: 1.75rem; }
 .top nav a:hover { color: var(--gold); }
 #lang { background: transparent; color: #fff; border: 1px solid #fff6; border-radius: 4px; padding: 4px 10px; cursor: pointer; font: inherit; }
 
-.hero { background: var(--dk1); color: #fff; padding: 48px 0 56px; }
-.hero-in { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center; }
+.hero { position: relative; background: var(--dk1) url("assets/banner-cover.jpg") 50% 53%/cover no-repeat; color: #fff; padding: 96px 0 104px; min-height: 620px; display: flex; align-items: center; }
+.hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(10,31,51,.95) 0%, rgba(10,31,51,.86) 30%, rgba(10,31,51,.55) 50%, rgba(10,31,51,.12) 68%, rgba(10,31,51,0) 82%); }
+.hero-in { position: relative; width: 100%; display: block; }
+.hero-txt { max-width: 600px; }
 .hero h1 { font-size: 2.5rem; }
 .lead { font-size: 1.15rem; color: #dbe6ef; max-width: 36em; }
-.hero-img { background: var(--lt2); border-radius: 12px; overflow: hidden; }
-.hero-img img { display: block; width: 100%; height: auto; }
 .hint { color: #b8c7d4; font-size: .9rem; }
 
 .search { display: flex; gap: 8px; margin: 22px 0 8px; max-width: 560px; }
@@ -95,7 +95,9 @@ table.t thead th { background: var(--dk2); color: #fff; font-weight: 600; }
 .foot p { margin: 4px 0; }
 
 @media (max-width: 860px) {
-  .hero-in { grid-template-columns: 1fr; }
+  .hero { min-height: 520px; padding: 64px 0 72px; background-position: 72% 45%; }
+  .hero::before { background: linear-gradient(180deg, rgba(10,31,51,.93) 0%, rgba(10,31,51,.82) 55%, rgba(10,31,51,.62) 100%); }
+  .hero-txt { max-width: none; }
   .hero h1 { font-size: 1.9rem; }
   .cards3, .cards4 { grid-template-columns: 1fr 1fr; }
   .big { grid-template-columns: 1fr 1fr; }
